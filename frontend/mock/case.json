@@ -1,0 +1,47 @@
+{
+  "id": "CB-1029",
+  "description": "my amazon order was cancelled and i didnt receive refund",
+  "status": "rejected",
+  "amount_claimed": 1850,
+  "amount_recovered": 0,
+  "intake": {
+    "dispute_type": "ecommerce_refund",
+    "merchant": "Amazon",
+    "amount": 1850,
+    "summary": "Order cancelled, refund not received",
+    "missing_info": []
+  },
+  "evidence": {
+    "items": [
+      { "id": "E1", "filename": "invoice.pdf", "kind": "invoice", "extracted": { "order_id": "404-1234567-1234567", "amount": 1850 }, "confidence": 0.9 }
+    ],
+    "missing": [],
+    "readiness": "strong",
+    "derived_amount": 1850,
+    "amount_source": "extracted from invoice.pdf"
+  },
+  "policy": {
+    "citations": [
+      { "source": "Consumer Protection (E-Commerce) Rules, 2020", "summary": "Grievance officer must acknowledge within 48 hours." }
+    ],
+    "responsible_party": "Amazon",
+    "reasoning": "Order cancelled by seller; refund owed to original payment method."
+  },
+  "claim": {
+    "subject": "Refund request - Rs 1,850",
+    "body": "Dear Amazon Grievance Officer, ...",
+    "amount": 1850,
+    "submit_to": "Amazon Grievance Officer",
+    "attachments": ["E1"]
+  },
+  "escalation": {
+    "recommended": { "level": 2, "channel": "National Consumer Helpline (1915 / INGRAM portal)", "why": "Pre-litigation mediation.", "estimated_timeline": "several weeks" },
+    "ladder": []
+  },
+  "timeline": [
+    { "at": "2026-11-18T12:00:00Z", "agent": "intake", "message": "Classified as ecommerce_refund" },
+    { "at": "2026-11-18T12:00:01Z", "agent": "evidence", "message": "Evidence readiness: strong" },
+    { "at": "2026-11-18T12:00:02Z", "agent": "policy", "message": "Found 2 applicable provisions" },
+    { "at": "2026-11-18T12:00:03Z", "agent": "negotiation", "message": "Merchant rejected: marked as delivered" }
+  ]
+}
